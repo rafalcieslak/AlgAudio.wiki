@@ -53,4 +53,24 @@
           </standardbox>
         </gui>
       </module>
+      
+      <module id="display">
+        <name>Display data</name>
+        <category>Debug</category>
+        <class name="DisplayModule"/>
+        <parrams>
+          <parram id="in1" type="datainlet"/>
+          <parram id="enabled" type="bool" default="false">
+            <reactfunc type="custom"/>
+          </parram>
+        </parrams>
+        <gui>
+          <standardbox>
+            <inlet id="in1"/>
+            <toggle id="enabled"/>
+            <placeholder id="drawarea" width="50" height="50"/>
+          </standardbox>
+        </gui>
+      </module>
+      
     </collection>
