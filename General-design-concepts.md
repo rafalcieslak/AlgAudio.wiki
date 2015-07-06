@@ -10,6 +10,7 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 - The usefulness of this software relies significantly on the wideness of the range of available modules. Each module (a connectible block) should represent a complete processing unit. Modules that have minimum functionality shall be avoided if possible.
 - The modules shall be configurable in real-time by the use of sliders, toggles and other applicable UI elements.
 - It should be possible to control the UI (including sliders) with the use of external hardware controllers (e.g. MIDI).
+- It shall be possible to control the software with external applications, using popular protocols such as MIDI or OSC.
 - The full internal configuration of a module should not be exposed to the user, if possible. The less the user has to know about a module to use it, the better.
 - For developers, it should be easy to implement new modules without modifying the core source code.
 - It should be possible for third parties to develop their own modules.
@@ -28,3 +29,13 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 - The module code (loaded from a shared lib) should be capable of any desired interaction with the host application. This includes displaying custom windows, specifying custom module UI elements, reacting on parameter changes in a custom way, subscribing to global timer events.
 - SDL2 shall be used to display graphics.
 - Module metadata will be stored in an XML-formatted file, the exact schema is TBD.
+
+
+### Stuff to remember
+
+- splash screen audio config & module selection
+- supernova support
+- slider binding
+- double/poly patches (self-managed canvas?)
+- audio display (spectrogram, ...)
+- horizontal ui
