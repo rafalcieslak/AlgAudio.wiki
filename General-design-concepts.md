@@ -30,6 +30,10 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 - SDL2 shall be used to display graphics.
 - Module metadata will be stored in an XML-formatted file, the exact schema is TBD.
 
+### Example module definition
+
+This file should contain a commented example of module definition: [example.xml](https://github.com/rafalcieslak/algAudio/blob/master/example.xml)
+It is only an overview, but it should give a pretty good idea of what to expect once the schema will be specified.
 
 ### Stuff to remember
 
