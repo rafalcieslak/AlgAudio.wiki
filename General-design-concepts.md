@@ -6,7 +6,7 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 
 ### Postulates
 
-- It is of highest priority that the user interface of AlgAudio should be extremely easy to learn.
+- It is of the highest priority that the user interface of AlgAudio should be extremely easy to learn.
 - The usefulness of this software relies significantly on the wideness of the range of available modules. Each module (a connectible block) should represent a complete processing unit. Modules that have minimum functionality shall be avoided if possible.
 - The modules shall be configurable in real-time by the use of sliders, toggles and other applicable UI elements.
 - It should be possible to control the UI (including sliders) with the use of external hardware controllers (e.g. MIDI).
@@ -19,7 +19,7 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 ### Design decisions
 
 - SuperCollider shall be used as the audio processing server.
-- The modules shall be implmeneted as a collection of pairs [shared library, metadata in text file]. The shared libraries will be dynamically loaded at runtime. They can contain any code that can be both perform internal module calculations, as well as expand application functionalities.
+- The modules shall be implemented as a collection of pairs [shared library, metadata in text file]. The shared libraries will be dynamically loaded at runtime. They can contain any code that can be both perform internal module calculations, as well as expand application functionalities.
 - A module definition should consist of at least:
   1. A piece of SC code, defining an SC synth (It's optional, see iii.).
   2. Metadata concerning that synth's arguments (type, range).
@@ -32,7 +32,7 @@ AlgAudio is meant to be an efficient and simple to use data-flow based audio pro
 
 ### Example module definition
 
-This file should contain a commented example of module definition: [example.xml](https://github.com/rafalcieslak/algAudio/blob/master/example.xml)
+This file should contain a commented example of module definition: [example.xml](https://github.com/rafalcieslak/algAudio/blob/master/modules/example.xml)
 
 It is only an overview, but it should give a pretty good idea of what to expect once the schema will be specified.
 
